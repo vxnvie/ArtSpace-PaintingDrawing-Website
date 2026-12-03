@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ArtSpace: a website for learning drawing and painting.">
+    <title>Art Lessons | ArtSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><span class="brand-icon">✿</span> ArtSpace</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation"
+          aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="drawing.html">Drawing</a>
+          <a href="painting.html">Painting</a>
+          <a href="lessons.html" aria-current="page">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="xml-data.html">XML Data</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button" aria-pressed="false"
+          aria-label="Change colour theme">◐</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div>
+          <p class="eyebrow">03 / Learn by doing</p>
+          <h1>Small lessons.<br><em>Steady progress.</em>
+          </h1>
+          <p>Search for a topic, choose an activity and practise it in your notebook.</p>
+        </div><img src="images/hero-art.svg" alt="Art materials on a sketchbook">
+      </section>
+      <section class="content-section">
+        <div class="section-title">
+          <p class="eyebrow">Find an activity</p>
+          <h2>Beginner art lessons</h2>
+          <p>Type a word such as pencil, colour or flower to find a lesson.</p>
+        </div>
+        <div class="search-box">
+          <label for="lessonSearch">Search lessons</label>
+          <input id="lessonSearch" type="search" placeholder="Search by lesson name or topic">
+        </div>
+        <div class="card-grid two" id="lessonList">
+          <article class="info-card lesson-card"><span class="tag">DRAWING · 15 MIN</span>
+            <h3>Basic shapes</h3>
+            <p>Practise circles, squares, rectangles and triangles. Combine them to draw a simple
+              object.</p>
+          </article>
+          <article class="info-card lesson-card"><span class="tag">DRAWING · 20 MIN</span>
+            <h3>Pencil shading</h3>
+            <p>Make a value scale with a pencil and use it to shade a ball.</p>
+          </article>
+          <article class="info-card lesson-card"><span class="tag">PAINTING · 25 MIN</span>
+            <h3>Colour mixing</h3>
+            <p>Mix primary colours and record the new colours in a small chart.</p>
+          </article>
+          <article class="info-card lesson-card"><span class="tag">PAINTING · 30 MIN</span>
+            <h3>Watercolour flower</h3>
+            <p>Paint a simple flower using a light wash and two or three colours.</p>
+          </article>
+        </div>
+        <p id="noLesson" class="status-message" aria-live="polite" hidden>No lesson found. Try
+          another word.</p>
+      </section>
+      <section class="content-section soft-section">
+        <div class="section-title">
+          <p class="eyebrow">Quick activity</p>
+          <h2>Test your art knowledge</h2>
+          <p>Choose one answer for each question and check your score.</p>
+        </div>
+        <form class="quiz-box" id="artQuiz">
+          <fieldset>
+            <legend>1. Which pencil is softer and usually makes a darker mark?</legend>
+            <label>
+            <input type="radio" name="q1" value="a"> 2H</label>
+            <label>
+            <input type="radio" name="q1" value="b"> HB</label>
+            <label>
+            <input type="radio" name="q1" value="c"> 6B</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. Which paint is mixed with water and often gives transparent layers?</legend>
+            <label>
+            <input type="radio" name="q2" value="a"> Watercolour</label>
+            <label>
+            <input type="radio" name="q2" value="b"> Oil paint</label>
+            <label>
+            <input type="radio" name="q2" value="c"> Wax crayon</label>
+          </fieldset>
+          <fieldset>
+            <legend>3. What do we use to make a drawing look light and dark?</legend>
+            <label>
+            <input type="radio" name="q3" value="a"> Shading</label>
+            <label>
+            <input type="radio" name="q3" value="b"> Cutting</label>
+            <label>
+            <input type="radio" name="q3" value="c"> Folding</label>
+          </fieldset>
+          <button class="button primary" type="submit">Check my answers</button>
+          <button class="button outline" type="reset" id="resetQuiz">Reset</button>
+          <p id="quizResult" class="status-message" aria-live="polite">
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><strong>ArtSpace</strong><span> Learn | Practise | Create</span>
+      </div><small>Web Technology Lab (30261107) | Student Project</small>
+    </footer>
+  </body>
+</html>

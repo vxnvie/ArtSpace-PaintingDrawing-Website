@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ArtSpace: a website for learning drawing and painting.">
+    <title>Artwork Gallery | ArtSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><span class="brand-icon">✿</span> ArtSpace</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation"
+          aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="drawing.html">Drawing</a>
+          <a href="painting.html">Painting</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="gallery.html" aria-current="page">Gallery</a>
+          <a href="xml-data.html">XML Data</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button" aria-pressed="false"
+          aria-label="Change colour theme">◐</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div>
+          <p class="eyebrow">04 / Get inspired</p>
+          <h1>A gallery of<br><em>creative ideas.</em>
+          </h1>
+          <p>Choose a category to see examples of drawing, painting or abstract art.</p>
+        </div><img src="images/artwork-2.svg" alt="Abstract art made from colourful shapes">
+      </section>
+      <section class="content-section">
+        <div class="section-title">
+          <p class="eyebrow">Artwork collection</p>
+          <h2>Explore the gallery</h2>
+        </div>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="drawing">Drawing</button>
+          <button class="filter-btn" data-filter="painting">Painting</button>
+          <button class="filter-btn" data-filter="abstract">Abstract</button>
+        </div>
+        <div class="gallery-grid" id="artGallery">
+          <figure class="gallery-item" data-category="painting"><img src="images/artwork-1.svg"
+            alt="Stylised hills at sunset">
+            <figcaption><strong>Hills at Sunset</strong><span>Painting</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="abstract"><img src="images/artwork-2.svg"
+            alt="Abstract flowing shapes">
+            <figcaption><strong>Flowing Shapes</strong><span>Abstract</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="drawing"><img src="images/artwork-3.svg"
+            alt="Simple geometric pencil sketch">
+            <figcaption><strong>Quiet Sketch</strong><span>Drawing</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="abstract"><img src="images/artwork-4.svg"
+            alt="Colour study using shapes and lines">
+            <figcaption><strong>Colour Study</strong><span>Abstract</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="painting"><img src="images/artwork-5.svg"
+            alt="Abstract garden painting">
+            <figcaption><strong>Abstract Garden</strong><span>Painting</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="drawing"><img src="images/artwork-6.svg"
+            alt="Line and form drawing">
+            <figcaption><strong>Line and Form</strong><span>Drawing</span>
+            </figcaption>
+          </figure>
+        </div>
+        <p id="galleryCount" class="small-note" aria-live="polite">Showing 6 artworks</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><strong>ArtSpace</strong><span> Learn | Practise | Create</span>
+      </div><small>Web Technology Lab (30261107) | Student Project</small>
+    </footer>
+  </body>
+</html>

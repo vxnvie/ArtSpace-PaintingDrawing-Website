@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<artLessons>
+    <lesson id="1">
+        <name>Basic Shapes</name>
+        <type>Drawing</type>
+        <level>Beginner</level>
+        <time>15 minutes</time>
+    </lesson>
+    <lesson id="2">
+        <name>Pencil Shading</name>
+        <type>Drawing</type>
+        <level>Beginner</level>
+        <time>20 minutes</time>
+    </lesson>
+    <lesson id="3">
+        <name>Colour Mixing</name>
+        <type>Painting</type>
+        <level>Beginner</level>
+        <time>25 minutes</time>
+    </lesson>
+    <lesson id="4">
+        <name>Watercolour Flower</name>
+        <type>Painting</type>
+        <level>Beginner</level>
+        <time>30 minutes</time>
+    </lesson>
+</artLessons>

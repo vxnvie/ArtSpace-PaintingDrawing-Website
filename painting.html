@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ArtSpace: a website for learning drawing and painting.">
+    <title>Painting Styles | ArtSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><span class="brand-icon">✿</span> ArtSpace</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation"
+          aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="drawing.html">Drawing</a>
+          <a href="painting.html" aria-current="page">Painting</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="xml-data.html">XML Data</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button" aria-pressed="false"
+          aria-label="Change colour theme">◐</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner paint-banner">
+        <div>
+          <p class="eyebrow">02 / Painting</p>
+          <h1>Explore colours.<br><em>Find your style.</em>
+          </h1>
+          <p>Painting is a fun way to express an idea using colours, brushes and different
+            materials.</p>
+        </div><img src="images/painting-art.svg" alt="Illustration of a colourful painting and brush">
+      </section>
+      <section class="content-section">
+        <div class="section-title">
+          <p class="eyebrow">Different materials</p>
+          <h2>Popular painting styles</h2>
+          <p>These are a few common types that beginners can try.</p>
+        </div>
+        <div class="card-grid two">
+          <article class="info-card">
+            <div class="swatch watercolor">W</div>
+            <h3>Watercolour</h3>
+            <p>Watercolour paints are mixed with water. They can make soft washes and transparent
+              layers.</p>
+            <ul>
+              <li>Use watercolour paper.</li>
+              <li>Start with light colours.</li>
+              <li>Allow each layer to dry.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <div class="swatch acrylic">A</div>
+            <h3>Acrylic painting</h3>
+            <p>Acrylic paint is bright and dries quickly. It can be used on paper, canvas and
+              other suitable surfaces.</p>
+            <ul>
+              <li>Keep a water cup nearby.</li>
+              <li>Wash brushes after use.</li>
+              <li>Paint in thin layers.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <div class="swatch poster">P</div>
+            <h3>Poster colours</h3>
+            <p>Poster colours are easy to use for school projects, simple designs and bold blocks
+              of colour.</p>
+            <ul>
+              <li>Mix colours on a palette.</li>
+              <li>Use a clean brush for each colour.</li>
+              <li>Do not use too much water.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <div class="swatch abstract">✿</div>
+            <h3>Abstract art</h3>
+            <p>Abstract art uses shapes, lines and colours to show a feeling or idea. It does not
+              need to look exactly like a real object.</p>
+            <ul>
+              <li>Try different shapes.</li>
+              <li>Use a limited colour set.</li>
+              <li>Enjoy experimenting.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="content-section soft-section">
+        <div class="section-title">
+          <p class="eyebrow">Colour basics</p>
+          <h2>Primary and secondary colours</h2>
+          <p>In the traditional red, yellow and blue paint model, mixing two primary colours makes
+            a secondary colour.</p>
+        </div>
+        <div class="colour-row">
+          <div><i class="dot red"></i><strong>Red</strong>
+          </div><span>+</span>
+          <div><i class="dot yellow"></i><strong>Yellow</strong>
+          </div><span>=</span>
+          <div><i class="dot orange"></i><strong>Orange</strong>
+          </div>
+          <div><i class="dot blue"></i><strong>Blue</strong>
+          </div><span>+</span>
+          <div><i class="dot yellow"></i><strong>Yellow</strong>
+          </div><span>=</span>
+          <div><i class="dot green"></i><strong>Green</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><strong>ArtSpace</strong><span> Learn | Practise | Create</span>
+      </div><small>Web Technology Lab (30261107) | Student Project</small>
+    </footer>
+  </body>
+</html>

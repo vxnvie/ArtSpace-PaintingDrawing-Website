@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ArtSpace: a website for learning drawing and painting.">
+    <title>Home | ArtSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><span class="brand-icon">✿</span> ArtSpace</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation"
+          aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="drawing.html">Drawing</a>
+          <a href="painting.html">Painting</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="xml-data.html">XML Data</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button" aria-pressed="false"
+          aria-label="Change colour theme">◐</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero home-hero">
+        <div class="hero-text">
+          <p class="eyebrow">A place to learn art</p>
+          <h1>Turn simple ideas into <em>beautiful art.</em>
+          </h1>
+          <p>Welcome to ArtSpace! Learn basic drawing techniques, understand painting styles and
+            try small art activities. Start with simple steps and enjoy the process.</p>
+          <div class="button-row"><a class="button primary" href="lessons.html">Explore lessons
+            →</a>
+            <a class="button outline" href="gallery.html">See artwork</a>
+          </div>
+          <p class="small-note">Start with a pencil, paper and a few colours.</p>
+        </div>
+        <div class="hero-image"><img src="images/hero-art.svg" alt="An illustration of a sketchbook, paint palette and pencil">
+        </div>
+      </section>
+      <section class="content-section">
+        <div class="section-title">
+          <p class="eyebrow">Explore the website</p>
+          <h2>Choose what you want to learn</h2>
+          <p>Each section introduces a different part of drawing and painting.</p>
+        </div>
+        <div class="card-grid three">
+          <article class="info-card">
+            <div class="card-emoji">✎</div>
+            <h3>Drawing techniques</h3>
+            <p>Learn sketching, shading, line drawing and simple perspective.</p><a href="drawing.html">Open
+              drawing page →</a>
+          </article>
+          <article class="info-card">
+            <div class="card-emoji">🎨</div>
+            <h3>Painting styles</h3>
+            <p>Explore watercolour, acrylic, poster colour and abstract art.</p><a href="painting.html">Open
+              painting page →</a>
+          </article>
+          <article class="info-card">
+            <div class="card-emoji">▧</div>
+            <h3>Art lessons</h3>
+            <p>Find small activities and check your knowledge with a quiz.</p><a href="lessons.html">Start
+              a lesson →</a>
+          </article>
+        </div>
+      </section>
+      <section class="quote-panel">
+        <p>Keep a sketchbook and try one small drawing every day.</p><span>TAKE YOUR TIME. ENJOY
+          MAKING.</span>
+      </section>
+      <section class="content-section bottom-callout">
+        <div>
+          <p class="eyebrow">Have something to share?</p>
+          <h2>Show us your creative side.</h2>
+          <p>Browse the gallery for ideas or try the contact form.</p>
+        </div><a class="button primary" href="contact.html">Contact us →</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><strong>ArtSpace</strong><span> Learn | Practise | Create</span>
+      </div><small>Web Technology Lab (30261107) | Student Project</small>
+    </footer>
+  </body>
+</html>

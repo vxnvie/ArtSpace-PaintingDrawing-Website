@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ArtSpace: a website for learning drawing and painting.">
+    <title>XML Lesson Data | ArtSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><span class="brand-icon">✿</span> ArtSpace</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation"
+          aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="drawing.html">Drawing</a>
+          <a href="painting.html">Painting</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="xml-data.html" aria-current="page">XML Data</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button" aria-pressed="false"
+          aria-label="Change colour theme">◐</button>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div>
+          <p class="eyebrow">05 / Structured information</p>
+          <h1>Art lessons stored<br><em>in an XML file.</em>
+          </h1>
+          <p>This page reads lesson information from an external XML file and displays it in a
+            table.</p>
+        </div><img src="images/drawing-art.svg" alt="Pencil drawing illustration">
+      </section>
+      <section class="content-section">
+        <div class="section-title">
+          <p class="eyebrow">XML demonstration</p>
+          <h2>Lesson data table</h2>
+          <p id="xmlStatus" class="status-message" aria-live="polite">Loading XML data...</p>
+        </div>
+        <div class="table-wrap">
+          <table id="xmlTable">
+            <thead>
+              <tr>
+                <th>Lesson ID</th>
+                <th>Lesson name</th>
+                <th>Type</th>
+                <th>Level</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="xmlRows">
+              <tr>
+                <td colspan="5">Please wait...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="notice-box"><strong>What is XML?</strong>
+          <p>XML is used to store information with tags. Each lesson has an ID and contains a
+            name, type, level and time. The JavaScript program reads these tags and places the
+            values in the table.</p>
+        </div>
+        <h2>XML example</h2>
+        <pre class="xml-code">&lt;lesson id="1"&gt;
+  &lt;name&gt;Basic Shapes&lt;/name&gt;
+  &lt;type&gt;Drawing&lt;/type&gt;
+  &lt;level&gt;Beginner&lt;/level&gt;
+  &lt;time&gt;15 minutes&lt;/time&gt;
+&lt;/lesson&gt;</pre>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><strong>ArtSpace</strong><span> Learn | Practise | Create</span>
+      </div><small>Web Technology Lab (30261107) | Student Project</small>
+    </footer>
+  </body>
+</html>
